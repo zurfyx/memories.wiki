@@ -1,1 +1,1 @@
-Welcome to the memories wiki!
+Geographical Memories was [part of the Google Summer of Code 2017](https://summerofcode.withgoogle.com/archive/2017/projects/6085183682904064/). Read more about it [here](https://github.com/zurfyx/memories/wiki/GSoC_2017).
